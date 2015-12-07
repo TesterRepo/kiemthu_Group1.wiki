@@ -206,7 +206,7 @@
 
 ***
 
-# 4.5 Đánh giá chung về kết quả kiểm thử
+* **4.5 Đánh giá chung về kết quả kiểm thử**
 * Kết quả kiểm thử có thể có nhận xét chung như sau: Phần mềm chạy tương đối tốt, các lỗi nghiêm trọng làm ảnh hưởng đến hoạt động của phần mềm, làm phần mềm chạy sai là ít.
 * Đa số các lỗi tìm ra là các lỗi về giao diện.
 * Trong đó. Tỉ lệ các lỗi thu được như sau:
@@ -231,13 +231,13 @@ Như vậy:
 
 ***
 
-# 4.6 Sự phụ thuộc vào môi trường kiểm thử:
+* **4.6 Sự phụ thuộc vào môi trường kiểm thử:**
 * Trong các ca kiểm thử này, môi trường kiểm thử không có tác động nhiều đến kết quả kiểm thử.
 * Vì thế, kết quả kiểm thử này là tương đối khách quan
 
 ***
 
-# 4.7 Kết quả kiểm thử cụ thể.
+* **4.7 Kết quả kiểm thử cụ thể.**
 * [Kết quả cụ thể được đưa ra trong bảng ](https://docs.google.com/document/d/198zZEpyG0NnHRvAelv5l0VqtIpP7ZC_p3XKIKDA4-pM/edit)
 
 
