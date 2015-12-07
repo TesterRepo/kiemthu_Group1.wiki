@@ -159,8 +159,8 @@
 
 ***
 
-* Làm sao để thực hiện kiểm thử hiệu suất ? Bằng kiểm thử Manual hay tự động ?
-* Thực tế không thể làm kiểm thử bằng tay vì một số hạn chế :
+* **Làm sao để thực hiện kiểm thử hiệu suất ? Bằng kiểm thử Manual hay tự động ?**
+* **Thực tế không thể làm kiểm thử bằng tay vì một số hạn chế :**
 
 ***
 
