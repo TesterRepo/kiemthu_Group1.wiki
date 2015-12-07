@@ -74,6 +74,7 @@
 
 * Hiệu suất của bất kỳ người tham gia thử nghiệm không phải do cá nhân. Tên cá nhân của người tham gia không nên được sử dụng trong tài liệu tham khảo bên ngoài phiên thử nghiệm.
 * Mô tả về hiệu suất của người tham gia không cần phải báo cáo cho người quản lý của mình.
+
 ***
 
 # 1.7 Thước đo khả năng sử dụng.
