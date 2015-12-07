@@ -11,20 +11,20 @@
 
 ***
 
-# 1.1 Tóm tắt các công việc cần thực hiện
+* **1.1 Tóm tắt các công việc cần thực hiện**
 * Tiến hành kiểm thử chức năng, kiểm thử giao diện của trang sachmem.com với sách Tiếng Anh 3 tập 1.
 * Nhóm tiến hành kiểm thử từng bài trong cuốn sách. Với mỗi bài, cần thực hiện đầy đủ các checklist sẽ được trình bày trong phần 2: Thiết kế ca kiểm thử của tài liệu này
 
 ***
 
-# 1.2 Phương pháp kiểm thử
+* **1.2 Phương pháp kiểm thử**
 * Dựa trên các checklist được xây dựng, Các thành viên cần thực hiện đầy đủ các mục đã đặt ra, sao cho việc kiểm thử bao phủ toàn bộ cuốn sách. Với mỗi bài tập của sách, cần trực tiếp làm để phát hiện ra lỗi
 * Kết quả thực hiện trong quá trình kiểm thử sẽ được ghi lại dựa trên các tiêu chí sẽ được đề cập đến trong phần 2: Thiết kế ca kiểm thử của tài liệu này.
 * Nếu phát hiện các lỗi, các thành viên sẽ lưu lại các lỗi này để tiếp tục theo dõi
 
 ***
 
-# 1.3 Nhân lực
+* **1.3 Nhân lực**
 * Nguyễn Thành Nam: Kiểm thử Unit1,2, 3 của cuốn sách.
 * Nguyễn Minh Chính: Kiểm thử Unit 4,5 và review1 của cuốn sách.
 * Dương Minh Đức: Kiểm thử Unit 6, 7 của cuốn sách
@@ -33,14 +33,14 @@
 
 ***
 
-# 1.4 Tập huấn
+* **1.4 Tập huấn**
 * Các thành viên tham gia kiểm thử sẽ được cung cấp mã sách để có thể xem được sách.
 * Tự học cách sử dụng website
 * Cung cấp tài liệu để lưu kết quả kiểm thử
 
 ***
 
-# 1.5 Quy trình
+* **1.5 Quy trình**
 * Các thành viên sẽ tiến hành kiểm thử tại nhà bằng máy tính cá nhân với trang web: sachmem.com. Các thành viên chỉ tiến hành kiểm thử với cuốn sách Tiếng Anh 3 Tập 1.
 * Phần mềm hỗ trợ: tùy ý
 * Người điều khiển, giám sát, hướng dẫn: Trần Tuấn Anh
@@ -48,7 +48,7 @@
 
 ***
 
-# 1.6 Vai trò
+* **1.6 Vai trò**
 * **Hướng dẫn:**
 ***
 
@@ -77,38 +77,38 @@
 
 ***
 
-# 1.7 Thước đo khả năng sử dụng.
+* **1.7 Thước đo khả năng sử dụng.**
 * Các thước đo dùng để đánh giá hiệu suất khả năng sử dụng. Một số tiêu chí đánh giá đó là tỷ lệ hoàn thành các thiết kế kiểm thử, mức độ bám sát yêu cầu chức năng, tỷ lệ lỗi, các đánh giá chủ quan cũng sẽ được sử dụng
 
 ***
 
-# 1.8 Kịch bản hoàn thành
+* **1.8 Kịch bản hoàn thành**
 * Mỗi kịch bản sẽ được hoàn thành khi các mục tiêu của kịch bản đã được thực hiện hết( dù thành công hay không) hoặc các mục tiêu kịch bản không thực hiện được bởi một lỗi nghiêm trọng
 
 ***
 
-# 1.9 Lỗi nghiêm trọng
+* **1.9 Lỗi nghiêm trọng**
 * Lỗi nghiêm trọng là độ lệch của kết quả ca kiểm thử với mục tiêu của kịch bản. Lấy hoặc thông báo các giá trị dữ liệu sai bởi quá trình làm việc của các thành viên là một lỗi nghiêm trọng. Những thành viên có thể không biết răng mục tiêu kịch bản là không chính xác hoặc không đầy đủ.
 
 ***
 
-# 1.10 Lỗi không nghiêm trọng
+* **1.10 Lỗi không nghiêm trọng**
 * Lỗi không nghiêm trọng là những lỗi không ảnh hưởng trực tiếp đến chức năng của phần mềm, nó thường là các lỗi nhỏ ở giao diện như font chữ, kích cỡ hình ảnh,….
 
 ***
 
-# 1.11 Những đánh giá chủ quan
+* **1.11 Những đánh giá chủ quan**
 * Các đánh giá chủ quan là các đánh giá được thu bởi người dùng hoặc chính các thành viên kiểm thử.
 * Các đánh giá này được thu lại bằng cách đặt ra các câu hỏi đối với người dùng
 
 ***
 
-# 1.12 Kịch bản hoàn thành Thời gian (thời gian vào công việc)
+* **1.12 Kịch bản hoàn thành Thời gian (thời gian vào công việc)**
 * Trong 4 ngày, từ 25/11/2015 đến 29/11/2015
 
 ***
 
-# 1.13 Mức độ nghiêm trọng vấn đề
+* **1.13 Mức độ nghiêm trọng vấn đề**
 * Mức độ nghiêm trọng của lỗi được quy định cụ thể tại phần 2: Thiết kế ca kiểm thử của tài liệu này
 * Đánh giá mức độ nghiêm trọng của lỗi. Có ba mức độ lỗi:
 
