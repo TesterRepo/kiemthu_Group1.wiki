@@ -133,19 +133,19 @@
 
 ***
 
-# [2.1 Kiểm thử Usability](https://docs.google.com/document/d/1L8zH9P2HcCNkcqlSclNtr6oMolSrPjoN5VEMxHYf37M/edit)
+* **[2.1 Kiểm thử Usability](https://docs.google.com/document/d/1L8zH9P2HcCNkcqlSclNtr6oMolSrPjoN5VEMxHYf37M/edit)**
 
 ***
 
-# [2.2 Kiểm thử kịch bản cho CSDL](https://docs.google.com/document/d/1OtfXNwB6LOpEWZ0R4RB1FBn1gyAZpJDnOEcM7FF3Gf0/edit)
+* **[2.2 Kiểm thử kịch bản cho CSDL](https://docs.google.com/document/d/1OtfXNwB6LOpEWZ0R4RB1FBn1gyAZpJDnOEcM7FF3Gf0/edit)**
 
 ***
 
-# [2.3 Kiểm thử bảo mật](https://docs.google.com/document/d/1jVNtpF3i-APrnJK5ed8r374fB61OS5QD9FRyQeV5508/edit)
+* **[2.3 Kiểm thử bảo mật](https://docs.google.com/document/d/1jVNtpF3i-APrnJK5ed8r374fB61OS5QD9FRyQeV5508/edit)**
 
 ***
 
-# 2.4 Kiểm thử tính năng
+* **2.4 Kiểm thử tính năng**
 * **Kịch bản chung :**
 
 ***
